@@ -27,6 +27,7 @@ Software Engineer and **MEng (ECE) graduate student at the University of Waterlo
 - 🔭 I build **scalable full-stack applications, cloud infrastructure, and production-grade AI/ML systems**.
 - 🧩 Comfortable across the stack: **C#/.NET, React/TypeScript, Python, Azure, GCP, Kubernetes**.
 - 🤖 Currently going deep on **agentic LLM systems** — RAG, structured extraction, evaluation, and observability.
+- 🧠 Experimenting with **open-source / local LLMs** (Ollama, LLaMA, Mistral, Hugging Face) and building **service-oriented, containerized, cloud-native** apps with secure RESTful APIs.
 - 🎯 **Open to New Grad / Full-Time Software Engineering roles** starting 2026.
 
 ---
@@ -67,12 +68,19 @@ Software Engineer and **MEng (ECE) graduate student at the University of Waterlo
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
 ![SQL Server](https://img.shields.io/badge/SQL_Server-CC2927?style=flat-square&logo=microsoftsqlserver&logoColor=white)
 
-**AI/ML & Observability**
+**Applied AI / LLM**
 
+![Hugging Face](https://img.shields.io/badge/Hugging_Face-FFD21E?style=flat-square&logo=huggingface&logoColor=black)
+![Ollama](https://img.shields.io/badge/Ollama-000000?style=flat-square&logo=ollama&logoColor=white)
+![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white)
 ![Vertex AI](https://img.shields.io/badge/Vertex_AI-4285F4?style=flat-square&logo=googlecloud&logoColor=white)
 ![Pydantic](https://img.shields.io/badge/Pydantic-E92063?style=flat-square&logo=pydantic&logoColor=white)
 ![ChromaDB](https://img.shields.io/badge/ChromaDB-FF6B6B?style=flat-square)
+![RAG](https://img.shields.io/badge/RAG_+_Vector_Search-5A45FF?style=flat-square)
 ![Langfuse](https://img.shields.io/badge/Langfuse-0A0A0A?style=flat-square)
+
+**Observability**
+
 ![Grafana](https://img.shields.io/badge/Grafana-F46800?style=flat-square&logo=grafana&logoColor=white)
 ![Prometheus](https://img.shields.io/badge/Prometheus-E6522C?style=flat-square&logo=prometheus&logoColor=white)
 
@@ -117,9 +125,20 @@ MERN-based event-booking and content platform for a theatre group.
 
 ### 📊 GitHub Stats
 
+<!--
+  NOTE: These cards are rendered by the SHARED public instance of github-readme-stats
+  (github-readme-stats.vercel.app), which is frequently rate-limited and is the usual
+  reason the images show as broken / alt-text. Two reliable fixes:
+    1. Refresh — it often loads on the second try.
+    2. Self-host on YOUR Vercel and replace "github-readme-stats.vercel.app" below
+       with "your-instance.vercel.app". See the chat notes for steps.
+  If it stays broken and you don't want to self-host, just delete this whole section.
+  cache_seconds=86400 reduces how often it re-queries the upstream API.
+-->
+
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Anik-AC&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="Anik's GitHub stats" height="170"/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Anik-AC&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" alt="Top Languages" height="170"/>
+  <img src="https://github-readme-stats.vercel.app/api?username=Anik-AC&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&cache_seconds=86400" alt="Anik's GitHub stats" height="170"/>
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Anik-AC&layout=compact&theme=tokyonight&hide_border=true&langs_count=8&cache_seconds=86400" alt="Top Languages" height="170"/>
 </p>
 
 ---
