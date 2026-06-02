@@ -22,7 +22,7 @@
 
 ### 👨‍💻 About Me
 
-Software Engineer and **MEng (ECE) graduate student at the University of Waterloo** (graduating Apr 2026), with **4+ years at Microsoft** supporting enterprise-scale, mission-critical systems and a recent **Software Engineering Co-op at Geotab**.
+Software Engineer and **MEng (ECE) graduate student at the University of Waterloo** (graduating Apr 2026), with **4+ years of software engineering experience** — including ~3 years at **Microsoft** supporting enterprise-scale, mission-critical systems and a recent **Software Engineering Co-op at Geotab**.
 
 - 🔭 I build **scalable full-stack applications, cloud infrastructure, and production-grade AI/ML systems**.
 - 🧩 Comfortable across the stack: **C#/.NET, React/TypeScript, Python, Azure, GCP, Kubernetes**.
